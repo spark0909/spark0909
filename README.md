@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ### 🧩 Algorithm
-[![solved.ac](https://github-readme-solvedac.hyp3rflow.vercel.app/api/?handle=star10909)](https://solved.ac/profile/star10909)
+[![solved.ac](https://solvedac-readme-badge.vercel.app/api/v1/badge?user=star10909&theme=dark)](https://solved.ac/profile/star10909)
