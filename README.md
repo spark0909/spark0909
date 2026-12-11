@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-### 🧩 Algorithm
+# 🧩 Algorithm
 [solved.ac 프로필 보기](https://solved.ac/profile/star10909)
 
 # 🛠️ 보안 실습 환경 세팅
